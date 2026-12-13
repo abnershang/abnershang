@@ -6,9 +6,9 @@
 
 # Abner Shang
 
-I work in business operations. I build tools for the parts I keep doing by hand, from checking a spreadsheet to picking up where an agent left off.
+I work in business operations and build tools I use myself, from checking Excel models to picking up where an AI agent left off.
 
-## Things I Build & Improve
+## Start Here
 
 - **[OpenClaw](https://github.com/openclaw/openclaw)** · I helped make [backups work on a running gateway](https://github.com/openclaw/openclaw/pull/72251), [restarts wait for startup migrations](https://github.com/openclaw/openclaw/pull/105544), and [Codex turns finish after tool calls, even when they go quiet](https://github.com/openclaw/openclaw/pull/88321).
 - **[ABS XLSX Turbo](https://github.com/abnershang/abs-xlsx-turbo)** · An Excel add-in I built for Mac. I use shortcuts to format models and color-code inputs, formulas, and links without changing the numbers.
