@@ -1,12 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img src="assets/header-light.svg" alt="Business, data, and software — connected by practical work." width="960" height="144">
+  <img src="assets/header-light.svg" alt="Make work easier to repeat." width="960" height="144">
 </picture>
 
 # Abner Shang
 
-I work across business operations, data, and software. I build tools for work I do often enough to notice where it gets slow or where it’s easy to make a mistake.
+I work in business operations. I build tools for the parts I keep doing by hand, from checking a spreadsheet to picking up where an agent left off.
 
 ## Things I Build & Improve
 
