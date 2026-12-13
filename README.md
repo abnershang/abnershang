@@ -6,38 +6,19 @@
 
 # Abner Shang
 
-I work across business, data, and software. I build tools and workflows to solve problems I run into in real work.
-
-Lately, I’ve been exploring how AI agents fit into that work: keeping context useful, making handoffs clearer, and checking what actually got done.
+I work across business operations, data, and software. I build tools for work I do often enough to notice where it gets slow or where it’s easy to make a mistake.
 
 ## Things I Build & Improve
 
-### [OpenClaw](https://github.com/openclaw/openclaw)
-
-Contributor. Reliability fixes across backups, updates, and Codex integration.
-
-[Backup reliability](https://github.com/openclaw/openclaw/pull/72251) · [Restart handling](https://github.com/openclaw/openclaw/pull/105544) · [Codex continuation](https://github.com/openclaw/openclaw/pull/88321)
-
-### [ZenMux Manager for Raycast](https://github.com/raycast/extensions/tree/main/extensions/zenmux-manager)
-
-A Raycast extension for checking ZenMux usage and accessing its models.
-
-### [PDF QR extraction](https://github.com/abnershang/get_qr_code_from_pdf)
-
-A utility that extracts QR data from PDFs into CSV, retaining the source file and page for tracing results back.
-
-## How I work
-
-- Make assumptions explicit and keep data traceable.
-- Leave enough context for someone else to continue the work.
-- Keep the tooling simple.
+- **[OpenClaw](https://github.com/openclaw/openclaw)** · I helped make [backups work on a running gateway](https://github.com/openclaw/openclaw/pull/72251), [restarts wait for startup migrations](https://github.com/openclaw/openclaw/pull/105544), and [Codex turns finish after tool calls, even when they go quiet](https://github.com/openclaw/openclaw/pull/88321).
+- **[ABS XLSX Turbo](https://github.com/abnershang/abs-xlsx-turbo)** · An Excel add-in I built for Mac. I use shortcuts to format models and color-code inputs, formulas, and links without changing the numbers.
+- **[MailX](https://github.com/GuqierMcl/MailX/pull/465)** · I contributed account profiles with keyboard shortcuts so I can switch between work and personal mail without searching across both.
+- **[ZenMux Manager for Raycast](https://www.raycast.com/abnershang/zenmux-manager)** · I added a Root Search widget that shows remaining subscription quota and pay-as-you-go balance.
 
 ## Writing
 
-I write about business execution, data, and working with AI.
+- [The Exit Test](https://abnershang.com/blog/the-exit-test) · What it takes to replace a tool once real work depends on it.
+- [Daily Signals, Monthly Targets](https://abnershang.com/blog/daily-signal-monthly-target) · Use daily data to spot problems you can fix. Judge results on the monthly target.
+- [The Handoff Is a Living Repo](https://abnershang.com/blog/human-team-mgmt-collab) · How people and agents can pick up each other’s work midstream.
 
-- [The Handoff Is a Living Repo](https://abnershang.com/blog/human-team-mgmt-collab)
-- [Your Spreadsheet Can't Tell a Fact From a Guess](https://abnershang.com/blog/unlabeled-numbers-are-rumors)
-
-[More writing at abnershang.com](https://abnershang.com)
-
+[More at abnershang.com](https://abnershang.com)
